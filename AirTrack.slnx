@@ -5,4 +5,7 @@
     <Project Path="src/AirTrack.Domain/AirTrack.Domain.csproj" />
     <Project Path="src/AirTrack.Infrastructure/AirTrack.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AirTrack.Domain.Tests/AirTrack.Domain.Tests.csproj" />
+  </Folder>
 </Solution>
