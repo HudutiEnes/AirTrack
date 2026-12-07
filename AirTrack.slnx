@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AirTrack.API/AirTrack.API.csproj" />
+    <Project Path="src/AirTrack.Application/AirTrack.Application.csproj" />
+    <Project Path="src/AirTrack.Domain/AirTrack.Domain.csproj" />
+    <Project Path="src/AirTrack.Infrastructure/AirTrack.Infrastructure.csproj" />
+  </Folder>
+</Solution>
